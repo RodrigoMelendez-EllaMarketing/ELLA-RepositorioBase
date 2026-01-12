@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    --primary: 332 100% 50%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 332 100% 50%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 332 100% 50%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 332 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Replace any blue focus rings with fuchsia */
+*:focus-visible {
+  outline-color: #ff048a;
+}
+
+/* Replace any blue links with fuchsia */
+a {
+  color: #ff048a;
+}
+
+a:hover {
+  color: #e60070;
+}
+
+/* Replace any blue selection color with fuchsia */
+::selection {
+  background-color: rgba(255, 4, 138, 0.2);
+}
+
+/* Override button styles to ensure they use fuchsia */
+.btn-primary,
+button[type="submit"],
+.btn-blue,
+.bg-blue-500,
+.bg-blue-600,
+.bg-blue-700 {
+  background-color: #ff048a !important;
+  border-color: #ff048a !important;
+}
+
+.btn-primary:hover,
+button[type="submit"]:hover,
+.btn-blue:hover,
+.bg-blue-500:hover,
+.bg-blue-600:hover,
+.bg-blue-700:hover {
+  background-color: #e60070 !important;
+  border-color: #e60070 !important;
+}
+
+.text-blue-500,
+.text-blue-600,
+.text-blue-700 {
+  color: #ff048a !important;
+}
+
+.border-blue-500,
+.border-blue-600,
+.border-blue-700 {
+  border-color: #ff048a !important;
+}
+
+/* Ensure SVG icons use the fuchsia color */
+svg.text-blue-500,
+svg.text-blue-600,
+svg.text-blue-700 {
+  color: #ff048a !important;
+}
